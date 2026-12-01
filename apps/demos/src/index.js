@@ -2,6 +2,10 @@ import { mount } from "svelte";
 import Demos from "./common/Index.svelte";
 
 import { Willow, WillowDark } from "@svar-ui/svelte-core";
+import {
+	Willow as Comments_Willow,
+	WillowDark as Comments_WillowDark,
+} from "@svar-ui/svelte-comments";
 import { WillowIcon, WillowDarkIcon } from "./common/icons/index";
 
 mount(Demos, {
@@ -14,13 +18,13 @@ mount(Demos, {
 			{
 				id: "willow",
 				label: "Willow",
-				component: Willow,
+				components: [Willow, Comments_Willow],
 				icon: WillowIcon,
 			},
 			{
 				id: "willow-dark",
 				label: "Dark",
-				component: WillowDark,
+				components: [WillowDark, Comments_WillowDark],
 				icon: WillowDarkIcon,
 			},
 		],

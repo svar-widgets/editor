@@ -57,7 +57,9 @@
 <svelte:window bind:innerWidth />
 
 {#each skins as obj}
-	<obj.component />
+	{#each obj.components as Theme}
+		<Theme />
+	{/each}
 {/each}
 
 <div class="layout" class:narrow={isMobileView}>

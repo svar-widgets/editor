@@ -1,3 +1,7 @@
+## 2.7.2
+
+- Using Svelte Core v2.6.3
+
 ## 2.7.1
 
 - Using Svelte Core v2.6.2
